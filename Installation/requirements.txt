@@ -1,0 +1,13 @@
+# Formation « Analyse de données avec Python » — Python 3.10 à 3.12
+jupyter
+ipykernel
+numpy
+pandas>=2.0
+matplotlib
+seaborn>=0.12
+scipy
+scikit-learn>=1.2
+joblib
+requests
+pyarrow
+openpyxl

@@ -1,0 +1,10 @@
+import pandas as pd
+import mysql.connector
+
+conn = mysql.connector.connect(host="localhost", user="root",
+                               password="", database="ma_base")
+df = pd.read_sql("SELECT * FROM ma_table", conn)
+conn.close()
+
+print(df)
+df.to_csv("ma_table.csv", index=False)

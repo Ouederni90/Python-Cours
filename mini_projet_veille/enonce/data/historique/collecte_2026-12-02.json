@@ -1,0 +1,366 @@
+{
+ "_avertissement": "Données FICTIVES (historique simulé pour le mini-projet J5), même structure que l'API prix-des-carburants-en-france-flux-instantane-v2. Collecte du 2026-12-02 à 20 h.",
+ "total_count": 40,
+ "results": [
+  {
+   "id": 69001001,
+   "adresse": "39 zone commerciale Nord",
+   "cp": "69001",
+   "ville": "LYON",
+   "code_departement": "69",
+   "gazole_prix": 1.641,
+   "gazole_maj": "2026-11-28T07:32:00+00:00"
+  },
+  {
+   "id": 69002002,
+   "adresse": "32 route Nationale 7",
+   "cp": "69001",
+   "ville": "Lyon",
+   "code_departement": "69",
+   "gazole_prix": 1.685,
+   "gazole_maj": "2026-12-02T06:42:00+00:00"
+  },
+  {
+   "id": 69003003,
+   "adresse": "47 rue de la République",
+   "cp": "69004",
+   "ville": "Lyon",
+   "code_departement": "69",
+   "gazole_prix": 1.701,
+   "gazole_maj": "2026-11-28T06:57:00+00:00"
+  },
+  {
+   "id": 69004004,
+   "adresse": "117 rue Pasteur",
+   "cp": "69005",
+   "ville": "Lyon",
+   "code_departement": "69",
+   "gazole_prix": 1.664,
+   "gazole_maj": "2026-12-02T08:19:00+00:00"
+  },
+  {
+   "id": 69005005,
+   "adresse": "43 rue Pasteur",
+   "cp": "69003",
+   "ville": " Lyon ",
+   "code_departement": "69",
+   "gazole_prix": 1.649,
+   "gazole_maj": "2026-12-02T07:29:00+00:00"
+  },
+  {
+   "id": 69006006,
+   "adresse": "18 rue de la République",
+   "cp": "69005",
+   "ville": "Lyon",
+   "code_departement": "69",
+   "gazole_prix": 1.718,
+   "gazole_maj": "2026-12-02T18:06:00+00:00"
+  },
+  {
+   "id": 69007007,
+   "adresse": "6 quai de la Gare",
+   "cp": "69006",
+   "ville": "Lyon",
+   "code_departement": "69",
+   "gazole_prix": 1.672,
+   "gazole_maj": "2026-12-01T07:58:00+00:00"
+  },
+  {
+   "id": 69008008,
+   "adresse": "36 zone commerciale Nord",
+   "cp": "69009",
+   "ville": "Lyon",
+   "code_departement": "69",
+   "gazole_prix": 1.696,
+   "gazole_maj": "2026-12-02T08:34:00+00:00"
+  },
+  {
+   "id": 75001009,
+   "adresse": "151 boulevard Victor Hugo",
+   "cp": "75005",
+   "ville": "PARIS",
+   "code_departement": "75",
+   "gazole_prix": 1.658,
+   "gazole_maj": "2026-12-01T08:58:00+00:00"
+  },
+  {
+   "id": 75002010,
+   "adresse": "175 zone commerciale Nord",
+   "cp": "75007",
+   "ville": "Paris",
+   "code_departement": "75",
+   "gazole_prix": 1.631,
+   "gazole_maj": "2026-11-28T07:52:00+00:00"
+  },
+  {
+   "id": 75003011,
+   "adresse": "39 rue de la République",
+   "cp": "75006",
+   "ville": "Paris",
+   "code_departement": "75",
+   "gazole_prix": 1.598,
+   "gazole_maj": "2026-12-01T08:59:00+00:00"
+  },
+  {
+   "id": 75004012,
+   "adresse": "120 quai de la Gare",
+   "cp": "75008",
+   "ville": "Paris",
+   "code_departement": "75",
+   "gazole_prix": 1.637,
+   "gazole_maj": "2026-11-30T08:43:00+00:00"
+  },
+  {
+   "id": 75005013,
+   "adresse": "136 avenue du Général Leclerc",
+   "cp": "75002",
+   "ville": " Paris ",
+   "code_departement": "75",
+   "gazole_prix": 1.68,
+   "gazole_maj": "2026-12-02T05:39:00+00:00"
+  },
+  {
+   "id": 75006014,
+   "adresse": "62 zone commerciale Nord",
+   "cp": "75004",
+   "ville": "Paris",
+   "code_departement": "75",
+   "gazole_prix": 1.702,
+   "gazole_maj": "2026-11-29T07:59:00+00:00"
+  },
+  {
+   "id": 75007015,
+   "adresse": "90 rue Pasteur",
+   "cp": "75002",
+   "ville": "Paris",
+   "code_departement": "75",
+   "gazole_prix": 1.722,
+   "gazole_maj": "2026-12-02T16:17:00+00:00"
+  },
+  {
+   "id": 75008016,
+   "adresse": "22 rue de la République",
+   "cp": "75007",
+   "ville": "Paris",
+   "code_departement": "75",
+   "gazole_prix": 1.705,
+   "gazole_maj": "2026-12-01T05:00:00+00:00"
+  },
+  {
+   "id": 75009017,
+   "adresse": "41 boulevard Victor Hugo",
+   "cp": "75003",
+   "ville": "PARIS",
+   "code_departement": "75",
+   "gazole_prix": null,
+   "gazole_maj": null
+  },
+  {
+   "id": 13001018,
+   "adresse": "167 rue de la République",
+   "cp": "13009",
+   "ville": "MARSEILLE",
+   "code_departement": "13",
+   "gazole_prix": 1.565,
+   "gazole_maj": "2026-12-02T06:06:00+00:00"
+  },
+  {
+   "id": 13002019,
+   "adresse": "16 rue Pasteur",
+   "cp": "13008",
+   "ville": "Marseille",
+   "code_departement": "13",
+   "gazole_prix": 1.719,
+   "gazole_maj": "2026-11-28T16:34:00+00:00"
+  },
+  {
+   "id": 13003020,
+   "adresse": "39 boulevard Victor Hugo",
+   "cp": "13003",
+   "ville": "Marseille",
+   "code_departement": "13",
+   "gazole_prix": 1.687,
+   "gazole_maj": "2026-11-29T07:29:00+00:00"
+  },
+  {
+   "id": 13004021,
+   "adresse": "26 quai de la Gare",
+   "cp": "13009",
+   "ville": "Marseille",
+   "code_departement": "13",
+   "gazole_prix": null,
+   "gazole_maj": null
+  },
+  {
+   "id": 13005022,
+   "adresse": "130 route Nationale 7",
+   "cp": "13009",
+   "ville": " Marseille ",
+   "code_departement": "13",
+   "gazole_prix": 1.723,
+   "gazole_maj": "2026-11-28T17:45:00+00:00"
+  },
+  {
+   "id": 13006023,
+   "adresse": "62 zone commerciale Nord",
+   "cp": "13002",
+   "ville": "Marseille",
+   "code_departement": "13",
+   "gazole_prix": 1.611,
+   "gazole_maj": "2026-12-02T16:53:00+00:00"
+  },
+  {
+   "id": 13007024,
+   "adresse": "25 zone commerciale Nord",
+   "cp": "13008",
+   "ville": "Marseille",
+   "code_departement": "13",
+   "gazole_prix": 1.673,
+   "gazole_maj": "2026-12-02T05:00:00+00:00"
+  },
+  {
+   "id": 59001025,
+   "adresse": "87 quai de la Gare",
+   "cp": "59008",
+   "ville": "LILLE",
+   "code_departement": "59",
+   "gazole_prix": 1.673,
+   "gazole_maj": "2026-12-02T05:03:00+00:00"
+  },
+  {
+   "id": 59002026,
+   "adresse": "47 avenue du Général Leclerc",
+   "cp": "59003",
+   "ville": "Lille",
+   "code_departement": "59",
+   "gazole_prix": 1.761,
+   "gazole_maj": "2026-12-02T07:49:00+00:00"
+  },
+  {
+   "id": 59003027,
+   "adresse": "47 zone commerciale Nord",
+   "cp": "59002",
+   "ville": "Lille",
+   "code_departement": "59",
+   "gazole_prix": 1.654,
+   "gazole_maj": "2026-12-02T08:20:00+00:00"
+  },
+  {
+   "id": 59004028,
+   "adresse": "107 avenue du Général Leclerc",
+   "cp": "59003",
+   "ville": "Lille",
+   "code_departement": "59",
+   "gazole_prix": null,
+   "gazole_maj": null
+  },
+  {
+   "id": 59005029,
+   "adresse": "115 boulevard Victor Hugo",
+   "cp": "59005",
+   "ville": " Lille ",
+   "code_departement": "59",
+   "gazole_prix": 1.596,
+   "gazole_maj": "2026-11-28T08:32:00+00:00"
+  },
+  {
+   "id": 33001030,
+   "adresse": "28 zone commerciale Nord",
+   "cp": "33008",
+   "ville": "BORDEAUX",
+   "code_departement": "33",
+   "gazole_prix": 1.717,
+   "gazole_maj": "2026-12-02T17:23:00+00:00"
+  },
+  {
+   "id": 33002031,
+   "adresse": "14 boulevard Victor Hugo",
+   "cp": "33001",
+   "ville": "Bordeaux",
+   "code_departement": "33",
+   "gazole_prix": 1.733,
+   "gazole_maj": "2026-11-30T07:54:00+00:00"
+  },
+  {
+   "id": 33003032,
+   "adresse": "76 avenue Jean Jaurès",
+   "cp": "33008",
+   "ville": "Bordeaux",
+   "code_departement": "33",
+   "gazole_prix": 1.615,
+   "gazole_maj": "2026-11-29T16:59:00+00:00"
+  },
+  {
+   "id": 33004033,
+   "adresse": "86 zone commerciale Nord",
+   "cp": "33002",
+   "ville": "Bordeaux",
+   "code_departement": "33",
+   "gazole_prix": 1.601,
+   "gazole_maj": "2026-12-01T08:00:00+00:00"
+  },
+  {
+   "id": 33005034,
+   "adresse": "78 route Nationale 7",
+   "cp": "33002",
+   "ville": " Bordeaux ",
+   "code_departement": "33",
+   "gazole_prix": 1.615,
+   "gazole_maj": "2026-12-02T05:18:00+00:00"
+  },
+  {
+   "id": 33006035,
+   "adresse": "12 zone commerciale Nord",
+   "cp": "33009",
+   "ville": "Bordeaux",
+   "code_departement": "33",
+   "gazole_prix": 1.717,
+   "gazole_maj": "2026-12-01T18:01:00+00:00"
+  },
+  {
+   "id": 44001036,
+   "adresse": "8 avenue Jean Jaurès",
+   "cp": "44003",
+   "ville": "NANTES",
+   "code_departement": "44",
+   "gazole_prix": 1.652,
+   "gazole_maj": "2026-12-02T07:49:00+00:00"
+  },
+  {
+   "id": 44002037,
+   "adresse": "117 rue de la République",
+   "cp": "44009",
+   "ville": "Nantes",
+   "code_departement": "44",
+   "gazole_prix": 1.594,
+   "gazole_maj": "2026-12-02T06:35:00+00:00"
+  },
+  {
+   "id": 44003038,
+   "adresse": "98 rue de la République",
+   "cp": "44008",
+   "ville": "Nantes",
+   "code_departement": "44",
+   "gazole_prix": 1.625,
+   "gazole_maj": "2026-12-02T05:02:00+00:00"
+  },
+  {
+   "id": 44004039,
+   "adresse": "35 avenue Jean Jaurès",
+   "cp": "44008",
+   "ville": "Nantes",
+   "code_departement": "44",
+   "gazole_prix": 1.671,
+   "gazole_maj": "2026-12-02T05:27:00+00:00"
+  },
+  {
+   "id": 44005040,
+   "adresse": "52 avenue du Général Leclerc",
+   "cp": "44002",
+   "ville": " Nantes ",
+   "code_departement": "44",
+   "gazole_prix": 1.654,
+   "gazole_maj": "2026-12-02T18:26:00+00:00"
+  }
+ ]
+}
